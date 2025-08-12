@@ -1,0 +1,19 @@
+{
+    "RaceNumber": 1,
+    "CarPoints": [
+        {
+            "x": -15.399999618530274,
+            "y": 0.0,
+            "z": 403.79998779296877
+        }
+    ],
+    "intExample": 5,
+    "strExample": "Hello!",
+    "boolExample": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "idSave": 226
+}
